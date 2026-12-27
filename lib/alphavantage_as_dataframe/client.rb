@@ -7,7 +7,7 @@ module AlphavantageAsDataframe
   class Client
 
     class << self
-      def get(params:, datatype: :df)
+      def get(params:, datatype: :json)
         new(params).public_send(datatype)
       end
     end
@@ -51,7 +51,7 @@ module AlphavantageAsDataframe
     end
 
     def response
-      @response ||= Faraday.get('https://www.alphavantage_as_dataframe.co/query') do |req|
+      @response ||= Faraday.get('https://www.alphavantage.co/query') do |req|
         req.params = default_params.merge(params)
       end.tap do |response|
         next if response.status == 200
