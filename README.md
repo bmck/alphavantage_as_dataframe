@@ -96,7 +96,7 @@ crypto.monthly
 ```
 
 ### Technical Indicators
-You can access all available indicators by simply using the actual technical indicator name listed on the [Alpha Vantage Documenetation](https://www.alphavantage_as_dataframe.co/documentation/#technical-indicators) as the method name (i.e. `.stoch`, `.rsi`, `.plus_dm`, `.ht_trendline`, etc.).
+You can access all available indicators by simply using the actual technical indicator name listed on the [Alpha Vantage Documenetation](https://www.alphavantage.co/documentation/#technical-indicators) as the method name (i.e. `.stoch`, `.rsi`, `.plus_dm`, `.ht_trendline`, etc.).
 
 You can also dig into [alphavantage_as_dataframe/indicator.rb](https://github.com/bmck/alphavantage_as_dataframe/blob/main/lib/alphavantage_as_dataframe/indicator.rb) to view the list of available indicators.
 

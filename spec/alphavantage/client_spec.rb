@@ -11,12 +11,12 @@ describe AlphavantageAsDataframe::Client do
 
       let(:body) do
         "{\n    \"Error Message\": \"the parameter apikey is invalid or missing. " \
-        "Please claim your free API key on (https://www.alphavantage_as_dataframe.co/support/#api-key). " \
+        "Please claim your free API key on (https://www.alphavantage.co/support/#api-key). " \
         "It should take less than 20 seconds.\"\n}"
       end
 
       before do
-        stub_request(:get, "https://www.alphavantage_as_dataframe.co/query?apikey=").
+        stub_request(:get, "https://www.alphavantage.co/query?apikey=").
           to_return(status: 200, body: body, headers: {})
       end
 
